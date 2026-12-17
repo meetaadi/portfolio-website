@@ -1,240 +1,763 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nabla&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Honk:MORF@15&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Geo:ital@0;1&family=Nabla:EDPT,EHLT@125,11&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Sixtyfour+Convergence&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Ink:wght@100..900&display=swap" rel="stylesheet">
-</head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aaditya Sadul | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Nabla&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Honk:MORF@15&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geo:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sixtyfour+Convergence&display=swap" rel="stylesheet">
 
 <style>
 
-
-    body{
-        background-color: #99a3a4;
-    }
-
-    .header{
-        background-color: #313636;
-        padding: 20px;
-        border-style:groove;
-        border-width: 6px;
-        margin: 10px;
-    }
-
-
-    h1{
-        font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-        font-weight: 200;
-    }
-
-    #heading{
-        font-family: nabla;
-        font-weight: 200;
-        font-size: 40px;
-        background-color: #313636;
-    }
-
-    .heading{
-        color: #fff;
-    }
-
-    ul{
-        list-style-type: none;
-        border-style:dashed;
-        border-width: 7px;
-        margin-right: auto;
-        padding: 10px;
-        background-color: #1e85bd;
-        text-align: center;
-        display: flex;
-        flex-wrap : wrap;
-        box-shadow: #303030 10px 5px 7px 4px ;
-        justify-content: center;
-    }
-
-    li{
-        display: flex;
-        flex-direction: column;
-        margin: 10px;
-        border-style: ridge;
-        border-width: 0.3rem;
-        padding: 5px;
-        
-    }
-
-   
-     li  a{
-        text-decoration: none;
-        font-family: Sixtyfour Convergence;
-        font-size: small;
-        font-style: oblique;
-        color: #d8dc16;
-        font-weight: 800;
-        background-color: #1e1e4c;
-        padding: 2%;
-    }
-
-    a:hover{
-        background-color: #000000;
-        padding: 6px;
-    }
-
-     a:active{
-        background-color: #000000;
-        padding: 3px;
-    }
-
-    .middle{
-       border-style:groove;
-       border-width: 6px;
-       padding: 20px;
-       margin: 10px;
-       background-color: #e81099;
-    }
-
-    #teamh1{
-        padding: 8px;
-        text-align: center;
-        text-decoration: underline;
-        font-family: bangers;
-        color: #FAF9F6;
-        -webkit-text-stroke: 1.5px black;
-    }
-
-    .team-frame {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
+* {
+    box-sizing: border-box;
 }
+
+body {
+    background-color: #99a3a4;
+    margin: 0;
+}
+
+/* HEADER */
+
+.header {
+    background-color: #313636;
+    padding: 20px;
+    border: 6px groove;
+    margin: 10px;
+}
+
+h1 {
+    font-family: Impact, Haettenschweiler, sans-serif;
+    font-weight: 200;
+}
+
+#heading {
+    font-family: Nabla;
+    font-weight: 200;
+    font-size: 40px;
+    background-color: #313636;
+}
+
+.heading {
+    color: white;
+}
+
+/* NAVIGATION */
+
+ul.navbar {
+    list-style-type: none;
+    border: 7px dashed;
+    margin-right: auto;
+    padding: 10px;
+    background-color: #1e85bd;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    box-shadow: #303030 10px 5px 7px 4px;
+    justify-content: center;
+}
+
+.navbar li {
+    display: flex;
+    margin: 10px;
+    border: 0.3rem ridge;
+    padding: 5px;
+}
+
+.navbar li a {
+    text-decoration: none;
+    font-family: 'Sixtyfour Convergence';
+    font-size: small;
+    font-style: oblique;
+    color: #d8dc16;
+    font-weight: 800;
+    background-color: #1e1e4c;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.navbar li a:hover {
+    background-color: black;
+    padding: 10px;
+}
+
+.navbar li a.active {
+    background-color: black;
+    outline: 2px solid yellow;
+}
+
+/* MAIN SECTION */
+
+.middle {
+    border: 6px groove;
+    padding: 20px;
+    margin: 10px;
+    background-color: #e81099;
+    min-height: 65vh;
+}
+
+#teamh1 {
+    padding: 8px;
+    text-align: center;
+    text-decoration: underline;
+    font-family: Bangers;
+    color: #FAF9F6;
+    -webkit-text-stroke: 1.5px black;
+}
+
+/* CONTENT CARDS */
+
+.team-frame {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.mem {
+    width: 45%;
+    max-width: 650px;
+    min-width: 280px;
+    padding: 20px;
+    margin: 17px;
+    border: 2px outset black;
+    box-shadow: 0px 4px 10px 5px #fbff00;
+    background-color: #FAF9F6;
+}
+
+.mem p {
+    font-family: Geo;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+h2 {
+    font-family: Honk;
+    font-size: 40px;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+.mem h3 {
+    font-family: Bangers;
+    font-size: 25px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #1e1e4c;
+    color: #d8dc16;
+    padding: 7px 12px;
+    margin: 5px;
+    font-family: Geo;
+    border: 2px ridge black;
+}
+
+/* FOOTER */
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    font-family: Geo;
+}
+
+/* PAGE NAVIGATION */
+
+.page {
+    display: none;
+}
+
+.page.active-page {
+    display: block;
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
 
     .mem {
-        width:45%;
-        max-width:650px;
-        min-width:280px;
-        padding: 20px;
-        margin: 17px;
-        border: 2px outset black;
-        box-sizing: border-box;
-        box-shadow: 0px 4px 10px 5px #fbff00;
-        background-color: #FAF9F6;
-}
-
-    .mem p{
-        font-family: geo;
-        font-size: 20px;
+        width: 80%;
     }
 
-    h2{
-        font-family: honk;
-        font-size: 40px;
-        text-shadow: 2px 2px 6px 6px #000000 ;
-}
-
-    /*Media Respsonive */
-
-    /* Tablets */
-@media (max-width:900px){
-
-    .mem{
-        width:80%;
+    .navbar li a {
+        font-size: 14px;
     }
 
-    li a{
-        font-size:14px;
-        color: red;
+    h2 {
+        font-size: 32px;
     }
 
-    h2{
-        font-size:32px;
-    }
-
-    .mem p{
-        font-size:18px;
+    .mem p {
+        font-size: 18px;
     }
 
 }
 
+/* PHONES */
 
-/* Phones */
-@media (max-width:600px){
+@media (max-width: 600px) {
 
-    ul{
-        flex-direction:column;
-        align-items:center;
+    ul.navbar {
+        flex-direction: column;
+        align-items: center;
     }
 
-    li{
-        width:80%;
-        color: red;
+    .navbar li {
+        width: 90%;
+        justify-content: center;
     }
 
-    .mem{
-        width:95%;
+    .navbar li a {
+        width: 100%;
+        text-align: center;
     }
 
-    #heading{
-        font-size:28px;
-        color: #fbff00;
+    .mem {
+        width: 95%;
+        min-width: unset;
     }
 
-    h2{
-        font-size:26px;
-        text-align:center;
+    #heading {
+        font-size: 28px;
     }
 
-    .mem p{
-        font-size:16px;
+    #teamh1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .mem p {
+        font-size: 16px;
     }
 
 }
-    
+
 </style>
+</head>
 
 <body>
-    <section class="header">
 
-    <h1 class="heading">Welcome to <a id="heading">Aaditya Sadul</a></h1>
+<!-- HEADER AND NAVBAR -->
 
-   <ul>
-    <li><a href="images/sadul.jpeg">HOME</a></li>
-    <li><a href="">CURRENT PROJECTS</a></li>
-    <li><a href="">PAST WORK</a></li>
-    <li><a href="">GOALS</a></li>
-   </ul>
-   </section>
+<section class="header">
 
-   <section class="middle">
-    <h1 id="teamh1">More About My Work : 
+    <h1 class="heading">
+        Welcome to <a id="heading">Aaditya Sadul</a>
     </h1>
 
-        <section class="mem" id="mem1">
-            <h2>Sadul</h2>
-            <p>I’m a Software Engineering student with a strong interest in building technology-driven solutions, 
-                exploring emerging technologies, and understanding how things work beneath the surface.<br> I enjoy turning ideas into practical projects, 
-                from full-stack web applications and management systems to experimenting with data structures, databases, and AI-powered tools.
-                <br>
-                <br>
-                Beyond development, I’m interested in problem-solving, mathematics, 
-                physics, and continuous learning. I value curiosity, independent thinking, 
-                and the ability to adapt across disciplines.<br> Whether I'm developing a project, 
-                exploring a new technology, or collaborating with a team, I aim to approach challenges with a 
-                combination of analytical thinking and creativity.</p>
+    <ul class="navbar">
+
+        <li><a class="active" onclick="showPage('home', this)">HOME</a></li>
+
+        <li><a onclick="showPage('projects', this)">CURRENT PROJECTS</a></li>
+
+        <li><a onclick="showPage('pastwork', this)">PAST WORK</a></li>
+
+        <li><a onclick="showPage('hobbies', this)">HOBBIES</a></li>
+
+        <li><a onclick="showPage('goals', this)">GOALS</a></li>
+
+    </ul>
+
+</section>
+
+
+<!-- ================= HOME PAGE ================= -->
+
+<div class="page active-page" id="home">
+
+<section class="middle">
+
+    <h1 id="teamh1">A Little About Me</h1>
+
+    <div class="team-frame">
+
+        <section class="mem">
+
+            <h2>Who Am I?</h2>
+
+            <p>
+                I'm Aaditya Sadul, a Software Engineering student
+                interested in technology, entrepreneurship, and
+                understanding the world beyond conventional boundaries.
+
+                I enjoy building things, experimenting with ideas,
+                and exploring the intersection of software,
+                mathematics, science, and emerging technologies.
+            </p>
+
         </section>
-        <br>
-        
 
-   </section>
+
+        <section class="mem">
+
+            <h2>What I Do</h2>
+
+            <p>
+                My interests revolve around software development,
+                full-stack applications, databases, artificial
+                intelligence, and problem-solving.
+
+                I enjoy taking an idea from a rough concept to
+                something functional, whether that's a management
+                system, a travel platform, or an experimental
+                data visualisation tool.
+            </p>
+
+        </section>
+
+
+        <section class="mem">
+
+            <h2>How I Think</h2>
+
+            <p>
+                I'm naturally curious about how things work.
+                I like asking questions, connecting seemingly
+                unrelated ideas, and learning through experimentation.
+
+                I value independent thinking, intellectual curiosity,
+                practical knowledge, and the willingness to explore
+                unfamiliar fields.
+            </p>
+
+        </section>
+
+
+        <section class="mem">
+
+            <h2>Current Interests</h2>
+
+            <p>
+                Artificial Intelligence, Quantum Computing,
+                emerging technology companies, mathematics,
+                physics, philosophy, international cultures,
+                and building useful digital products.
+
+                There's always something new worth investigating.
+            </p>
+
+        </section>
+
+    </div>
+
+</section>
+
+</div>
+
+
+<!-- ================= CURRENT PROJECTS ================= -->
+
+<div class="page" id="projects">
+
+<section class="middle">
+
+    <h1 id="teamh1">Things I'm Building Right Now</h1>
+
+    <div class="team-frame">
+
+
+        <section class="mem">
+
+            <h2>PsyRoam</h2>
+
+            <h3>Travel Technology | Social Platform</h3>
+
+            <p>
+                A travel-oriented social platform designed to help
+                people discover destinations, create itineraries,
+                connect with other travellers, and experience places
+                through local knowledge.
+
+                The idea combines trip planning, social networking,
+                location-based discovery, and interactive travel
+                challenges.
+            </p>
+
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Supabase</span>
+
+        </section>
+
+
+        <section class="mem">
+
+            <h2>Soledify</h2>
+
+            <h3>Industry Project | Business Management</h3>
+
+            <p>
+                A web-based email and operations management system
+                for a solar installation and energy auditing company.
+
+                The platform focuses on handling customer enquiries,
+                quotations, installation requests, inventory,
+                procurement, supplier coordination, and audits.
+            </p>
+
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Java</span>
+            <span class="tag">MySQL</span>
+
+        </section>
+
+
+        <section class="mem">
+
+            <h2>Quantum & AI Research</h2>
+
+            <h3>Research Exploration</h3>
+
+            <p>
+                Exploring research opportunities in quantum
+                computing, artificial intelligence, and emerging
+                computational technologies.
+
+                Interested in understanding current research,
+                reading academic publications, and connecting
+                theoretical concepts with practical applications.
+            </p>
+
+            <span class="tag">AI</span>
+            <span class="tag">Quantum Computing</span>
+            <span class="tag">Research</span>
+
+        </section>
+
+
+    </div>
+
+</section>
+
+</div>
+
+
+<!-- ================= PAST WORK ================= -->
+
+<div class="page" id="pastwork">
+
+<section class="middle">
+
+    <h1 id="teamh1">Things I've Built</h1>
+
+    <div class="team-frame">
+
+
+        <section class="mem">
+
+            <h2>Cybercrime Case Management</h2>
+
+            <h3>Application Development</h3>
+
+            <p>
+                A cybercrime case management simulator designed
+                to organise digital crime investigations.
+
+                The system models different roles, including
+                complainants, investigators, forensic teams,
+                and administrators, with structured case handling
+                and management workflows.
+            </p>
+
+            <span class="tag">Java</span>
+            <span class="tag">OOP</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">HTML/CSS/JS</span>
+
+        </section>
+
+
+        <section class="mem">
+
+            <h2>Currency Trend Visualiser</h2>
+
+            <h3>Data Visualisation</h3>
+
+            <p>
+                An application focused on visualising currency
+                movements and trends through interactive data
+                representations.
+
+                The project explores how financial information
+                can be presented in a more understandable and
+                accessible format.
+            </p>
+
+            <span class="tag">Web Development</span>
+            <span class="tag">Data Visualisation</span>
+            <span class="tag">JavaScript</span>
+
+        </section>
+
+
+        <section class="mem">
+
+            <h2>MediFlow</h2>
+
+            <h3>Healthcare Management System</h3>
+
+            <p>
+                A healthcare management project exploring
+                appointment handling, patient workflows, and
+                scheduling.
+
+                Its data structure concepts include priority
+                queues, graphs, and binary trees for improving
+                appointment organisation and waiting-time
+                management.
+            </p>
+
+            <span class="tag">Data Structures</span>
+            <span class="tag">Java</span>
+            <span class="tag">Algorithms</span>
+
+        </section>
+
+
+    </div>
+
+</section>
+
+</div>
+
+
+<!-- ================= HOBBIES ================= -->
+
+<div class="page" id="hobbies">
+
+<section class="middle">
+
+    <h1 id="teamh1">Beyond the Screen</h1>
+
+    <div class="team-frame">
+
+
+        <section class="mem">
+
+            <h2>Philosophy</h2>
+
+            <p>
+                Exploring philosophical ideas, human behaviour,
+                existentialism, Stoicism, and the works of thinkers
+                such as Nietzsche and Socrates.
+
+                I enjoy questioning assumptions and understanding
+                different perspectives on life.
+            </p>
+
+        </section>
+
+
+        <section class="mem">
+
+            <h2>Science & Mathematics</h2>
+
+            <p>
+                An interest in physics, mathematical reasoning,
+                scientific discoveries, and the fundamental
+                principles behind the universe.
+
+                I particularly enjoy exploring ideas that connect
+                theoretical knowledge with real-world technology.
+            </p>
+
+        </section>
+
+
+        <section class="mem">
+
+            <h2>Travel & Culture</h2>
+
+            <p>
+                Exploring international cultures, languages,
+                architecture, food, and the everyday lives of
+                people around the world.
+
+                Currently interested in learning about Italian
+                culture, language, and contemporary society.
+            </p>
+
+        </section>
+
+
+        <section class="mem">
+
+            <h2>Fitness & Chess</h2>
+
+            <p>
+                Interested in strength training, physical fitness,
+                strategic thinking, and chess.
+
+                I enjoy activities that require consistency,
+                patience, and continuous improvement.
+            </p>
+
+        </section>
+
+
+    </div>
+
+</section>
+
+</div>
+
+
+<!-- ================= GOALS ================= -->
+
+<div class="page" id="goals">
+
+<section class="middle">
+
+    <h1 id="teamh1">Where I'm Headed</h1>
+
+    <div class="team-frame">
+
+
+        <section class="mem">
+
+            <h2>Technical Mastery</h2>
+
+            <p>
+                Develop a strong foundation in computer science,
+                software engineering, algorithms, systems design,
+                artificial intelligence, and emerging technologies.
+
+                Build the ability to understand and create
+                technology rather than simply use it.
+            </p>
+
+        </section>
+
+
+        <section class="mem">
+
+            <h2>Research & Innovation</h2>
+
+            <p>
+                Explore research opportunities in AI, quantum
+                computing, and advanced computational systems.
+
+                Learn from researchers, contribute to meaningful
+                projects, and develop the ability to investigate
+                complex technical problems.
+            </p>
+
+        </section>
+
+
+        <section class="mem">
+
+            <h2>Entrepreneurship</h2>
+
+            <p>
+                Understand how businesses, technology, and
+                capital interact.
+
+                Explore promising industries, identify meaningful
+                problems, develop products, and eventually build
+                ventures that create genuine value.
+            </p>
+
+        </section>
+
+
+        <section class="mem">
+
+            <h2>Personal Growth</h2>
+
+            <p>
+                Become a well-rounded individual through
+                continuous learning, physical fitness, travel,
+                intellectual exploration, and meaningful
+                relationships.
+
+                Build independence, discipline, adaptability,
+                and the freedom to pursue interesting opportunities.
+            </p>
+
+        </section>
+
+
+    </div>
+
+</section>
+
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+
+<div class="footer">
+
+    <p>
+        Always learning. Always exploring.
+        © 2026 Aaditya Sadul
+    </p>
+
+</div>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+function showPage(pageId, clickedLink) {
+
+    // Hide all pages
+
+    let pages = document.querySelectorAll(".page");
+
+    pages.forEach(function(page) {
+        page.classList.remove("active-page");
+    });
+
+
+    // Display selected page
+
+    document.getElementById(pageId).classList.add("active-page");
+
+
+    // Remove active class from all navbar links
+
+    let links = document.querySelectorAll(".navbar a");
+
+    links.forEach(function(link) {
+        link.classList.remove("active");
+    });
+
+
+    // Highlight selected navbar link
+
+    clickedLink.classList.add("active");
+
+    // Return to top when switching pages
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
 </body>
-
 </html>
+
 
 
 
